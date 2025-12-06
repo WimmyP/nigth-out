@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night Out - Transformando la Industria de Eventos en Bolivia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo-container">
+                <img src="logo.png" alt="Night Out" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a onclick="showPage('home')">Inicio</a></li>
+                <li><a onclick="showPage('about')">Sobre Nosotros</a></li>
+                <li><a onclick="showPage('contact')" class="nav-cta">Contacto</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Night Out</h1>
+                    <p>La plataforma que transforma la gestión de eventos en Sucre, Bolivia. Conectamos organizadores, artistas y asistentes en un ecosistema seguro y profesional.</p>
+                    <button class="cta-button" onclick="showPage('contact')">Contáctanos</button>
+                    <button class="cta-button secondary" onclick="scrollToSection('opportunity')">Conoce Más</button>
+                </div>
+                <!-- <div class="hero-image">
+                    <p>Imagen principal de evento en Sucre<br>(Placeholder - Reemplazar)</p>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Opportunity Section -->
+        <section class="opportunity-section" id="opportunity">
+            <div class="container">
+                <h2 class="section-title">La Oportunidad</h2>
+                <p class="section-subtitle">Transformamos una industria informal en un ecosistema profesional</p>
+                
+                <div class="problem-solution">
+                    <div class="problem-card">
+                        <h3>El Problema</h3>
+                        <p>La industria de eventos en Sucre opera de manera informal y fragmentada. Sobreventa de entradas, falta de seguridad en pagos, contratación informal de artistas y ausencia de garantías legales generan desconfianza y pérdidas económicas para todos.</p>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <h3>Nuestra Solución</h3>
+                        <p>Night Out es la única plataforma que cubre el 100% del proceso: venta segura de tickets con QR, red profesional para contratar talento, y sistema Escrow que garantiza pagos. Todo integrado en una sola plataforma.</p>
+                    </div>
+                </div>
+
+                <h3 style="text-align: center; color: #582aa7; font-size: 2em; margin: 60px 0 40px; font-weight: 800;">¿Por Qué Contactarnos?</h3>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h4>Para Inversores</h4>
+                        <p>Mercado de $250M con baja competencia. Modelo validado con múltiples fuentes de ingreso y alta barrera de entrada.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Para Organizadores</h4>
+                        <p>Reduce costos, elimina sobreventa, gestiona todo desde una plataforma y accede a red verificada de talento.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Para Artistas</h4>
+                        <p>Formaliza tu trabajo, garantiza pagos, aumenta visibilidad y construye reputación profesional.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Para Locales</h4>
+                        <p>Promociona eventos, optimiza aforo, gestiona múltiples eventos y analiza estadísticas de asistentes.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Para el Ecosistema</h4>
+                        <p>Profesionalización de la industria cultural con derechos laborales garantizados e impacto social positivo.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Para Partners</h4>
+                        <p>Alianzas estratégicas, expansión regional y modelo White Label para replicar en otras ciudades.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h3>¿Listo para Transformar la Industria de Eventos?</h3>
+            <p>Únete a la revolución digital de la gestión de eventos en Bolivia</p>
+            <button class="cta-button" onclick="showPage('contact')">Contáctanos Ahora</button>
+        </section>
+
+        <!-- Audience Section -->
+        <section class="audience-section" id="audience">
+            <div class="container">
+                <h2 class="section-title">A Quién Servimos</h2>
+                <p class="section-subtitle">Nuestro ecosistema conecta a todos los actores de la industria de eventos</p>
+                
+                <div class="audience-grid">
+                    <div class="audience-card">
+                        <h4>Organizadores de Eventos</h4>
+                        <p>Productores y promotores que necesitan gestionar eventos de forma profesional con herramientas centralizadas.</p>
+                        <span class="audience-tag">Fácil de Alcanzar</span>
+                    </div>
+                    
+                    <div class="audience-card">
+                        <h4>Locales Nocturnos</h4>
+                        <p>Discotecas, bares y espacios culturales que buscan maximizar ocupación y eficiencia.</p>
+                        <span class="audience-tag">Moderadamente Alcanzable</span>
+                    </div>
+                    
+                    <div class="audience-card">
+                        <h4>Músicos y Artistas</h4>
+                        <p>Profesionales que desean formalizar su trabajo, garantizar pagos y aumentar visibilidad.</p>
+                        <span class="audience-tag">Fácil de Alcanzar</span>
+                    </div>
+                    
+                    <div class="audience-card">
+                        <h4>Proveedores de Servicios</h4>
+                        <p>Técnicos de sonido, iluminación, seguridad que buscan contratos formales.</p>
+                        <span class="audience-tag">Moderadamente Alcanzable</span>
+                    </div>
+                    
+                    <div class="audience-card">
+                        <h4>Asistentes a Eventos</h4>
+                        <p>Público general que busca compra segura, sin sobreventa, con acceso garantizado.</p>
+                        <span class="audience-tag">Fácil de Alcanzar</span>
+                    </div>
+                    
+                    <div class="audience-card">
+                        <h4>Industria Cultural</h4>
+                        <p>El ecosistema completo se beneficia de profesionalización y confianza en el mercado.</p>
+                        <span class="audience-tag">Impacto Indirecto</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" id="market">
+            <div class="container">
+                <h2 class="section-title" style="color: white; margin-bottom: 20px;">El Mercado Nos Respalda</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9); margin-bottom: 60px;">Potencial de mercado validado con datos reales</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>$250M</h3>
+                        <p>Mercado Total Direccionable en Bolivia</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>$5M</h3>
+                        <p>Mercado Accesible en Ciudades Principales</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>$500K</h3>
+                        <p>Meta de Ingresos Primer Año</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Cobertura del Proceso de Eventos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                <p class="section-subtitle">Un equipo multidisciplinario comprometido con transformar la industria de eventos</p>
+                
+                <div class="team-intro">
+                    <div class="team-intro-text">
+                        <h3>Nuestra Historia</h3>
+                        <p>Night Out nace de la necesidad identificada en Sucre, Bolivia, de profesionalizar y digitalizar la industria de eventos. Observamos problemas recurrentes: sobreventa de entradas, falta de seguridad en pagos y contrataciones informales que afectan a todos los participantes.</p>
+                        <p>Con un equipo de profesionales en tecnología, diseño, legal y marketing, desarrollamos una plataforma integral que no solo resuelve estos problemas, sino que crea un ecosistema completo de confianza y profesionalismo.</p>
+                        <p>Nuestro enfoque único combina tecnología de punta con un profundo entendimiento del mercado boliviano, creando soluciones que realmente funcionan para nuestra realidad.</p>
+                    </div>
+                    <div class="team-intro-image">
+                        <p>Imagen del equipo o de la plataforma<br>(Placeholder - Reemplazar)</p>
+                    </div>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h4>Visión</h4>
+                        <p>Transformar la industria nocturna y cultural en Sucre, garantizando eventos seguros y profesionales que conecten a todos los actores del ecosistema.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h4>Misión</h4>
+                        <p>Facilitar la gestión integral de eventos, asegurando la venta de boletos y pagos, para crear experiencias inolvidables y seguras.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h4>Compromiso</h4>
+                        <p>Profesionalización, seguridad y transparencia en cada evento. Garantizamos derechos laborales y creamos valor para todos.</p>
+                    </div>
+                </div>
+
+                <h3 style="text-align: center; color: #582aa7; font-size: 2em; margin: 60px 0 40px; font-weight: 800;">Nuestro Equipo</h3>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member-avatar">EP</div>
+                        <h4>Emily Peñaranda</h4>
+                        <p class="role">Líder del Proyecto</p>
+                        <p>Backend & DevOps. Arquitectura de sistemas.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">DS</div>
+                        <h4>Dario Siñani</h4>
+                        <p class="role">Infraestructura</p>
+                        <p>DevOps & Cloud. Escalabilidad.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">JR</div>
+                        <h4>Jhon Ramirez</h4>
+                        <p class="role">Frontend & Ventas</p>
+                        <p>Desarrollo frontend y coordinación comercial.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">FD</div>
+                        <h4>Fernanda Dávalos</h4>
+                        <p class="role">Legal</p>
+                        <p>Derecho comercial y modelo Escrow.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">DR</div>
+                        <h4>Danner Ramos</h4>
+                        <p class="role">Ventas</p>
+                        <p>Estrategia comercial y alianzas.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">AH</div>
+                        <h4>Alfred Hernández</h4>
+                        <p class="role">Diseño UI/UX</p>
+                        <p>Experiencia de usuario e interfaces.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">JG</div>
+                        <h4>José Guevara</h4>
+                        <p class="role">Marketing</p>
+                        <p>Análisis de mercado y estrategia digital.</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 60px;">
+                    <button class="cta-button" onclick="showPage('contact')">¿Quieres Conocernos Mejor? Contáctanos</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page">
+        <div class="container" style="background: #f8f9fa; padding: 80px 20px;">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">¿Listo para ser parte de la transformación? Completa el formulario y nos pondremos en contacto contigo</p>
+            
+            <div class="contact-container">
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="apellido">Apellido *</label>
+                        <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico *</label>
+                        <input type="email" id="correo" name="correo" required placeholder="tu@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (opcional)</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+591 7XXXXXXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="motivo">Motivo de Contacto *</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="inversion">Oportunidad de Inversión</option>
+                            <option value="organizador">Soy Organizador de Eventos</option>
+                            <option value="artista">Soy Artista/Músico</option>
+                            <option value="local">Represento un Local</option>
+                            <option value="proveedor">Soy Proveedor de Servicios</option>
+                            <option value="partnership">Alianza Estratégica</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos más sobre tu interés en Night Out..."></textarea>
+                    </div>
+                    
+                    <div class="form-buttons">
+                        <button type="submit" class="submit-button">Enviar Mensaje</button>
+                        <button type="button" class="whatsapp-button" onclick="sendWhatsApp()">Contactar por WhatsApp</button>
+                    </div>
+                </form>
+                
+                <div style="margin-top: 40px; text-align: center; padding-top: 40px; border-top: 2px solid #e6e6e6;">
+                    <h4 style="color: #582aa7; margin-bottom: 15px; font-weight: 700;">Información de Contacto</h4>
+                    <p style="color: #666; margin-bottom: 10px; font-weight: 500;">Email: innova.group.startup@hotmail.com</p>
+                    <p style="color: #666; font-weight: 500;">Sucre, Bolivia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Night Out</h4>
+                <p>Plataforma integral para la gestión profesional de eventos en Bolivia. Transformando la industria con tecnología, seguridad y profesionalismo.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navegación</h4>
+                <p onclick="showPage('home')">Inicio</p>
+                <p onclick="showPage('about')">Sobre Nosotros</p>
+                <p onclick="showPage('contact')">Contacto</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>Email: innova.group.startup@hotmail.com<br>Sucre, Bolivia</p>
+            </div>
+            <div class="footer-section">
+                <h4>Servicios</h4>
+                <p>Venta Segura de Tickets<br>Red Profesional de Talento<br>Sistema de Pagos Escrow<br>Gestión Integral de Eventos</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Night Out - Todos los derechos reservados | Transformando la industria nocturna y cultural de Bolivia</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation between pages
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+        
+        // Scroll to section within home page
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                const offset = 80; // Header height
+                const elementPosition = section.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - offset;
+                
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+        
+        // Handle form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const formData = {
+                nombre: document.getElementById('nombre').value,
+                apellido: document.getElementById('apellido').value,
+                correo: document.getElementById('correo').value,
+                telefono: document.getElementById('telefono').value || 'No proporcionado',
+                motivo: document.getElementById('motivo').options[document.getElementById('motivo').selectedIndex].text,
+                mensaje: document.getElementById('mensaje').value
+            };
+            
+            const emailBody = `Nuevo contacto desde Night Out:
+            
+Nombre: ${formData.nombre} ${formData.apellido}
+Email: ${formData.correo}
+Teléfono: ${formData.telefono}
+Motivo: ${formData.motivo}
+
+Mensaje:
+${formData.mensaje}`;
+            
+            const mailtoLink = `mailto:contacto@nightout.bo?subject=Contacto desde Night Out - ${formData.motivo}&body=${encodeURIComponent(emailBody)}`;
+            window.location.href = mailtoLink;
+            
+            alert('¡Gracias por contactarnos! Se abrirá tu cliente de correo para enviar el mensaje.');
+        }
+        
+        // Send WhatsApp message
+        function sendWhatsApp() {
+            const nombre = document.getElementById('nombre').value;
+            const apellido = document.getElementById('apellido').value;
+            const correo = document.getElementById('correo').value;
+            const motivo = document.getElementById('motivo').options[document.getElementById('motivo').selectedIndex].text;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            if (!nombre || !apellido || !correo || !motivo || !mensaje) {
+                alert('Por favor completa todos los campos obligatorios antes de enviar por WhatsApp');
+                return;
+            }
+            
+            const whatsappMessage = `Hola, soy ${nombre} ${apellido}.
+
+Email: ${correo}
+Motivo: ${motivo}
+
+${mensaje}`;
+            
+            
+            const phoneNumber = '59165497395'; 
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
